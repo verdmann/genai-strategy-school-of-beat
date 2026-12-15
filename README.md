@@ -7,7 +7,7 @@ Dieses Repository gehört zu meinem Portfolio (Projekt 2). Dort steht die Zusamm
 
 ## Worum geht es?
 
-Wie kann ein Kleinstunternehmen ohne IT-Personal generative KI sinnvoll einsetzen? Das Projekt entwickelt eine Strategie in zwei Stufen (erst Automatisierung, dann ein Online-Kurs aus vorhandenem Unterrichtsmaterial) und entwirft einen KI-Agenten, den „Admissions Assistant“, der Anfragen von Interessent:innen bearbeitet. Den Agenten habe ich als Prototyp in n8n mit Claude umgesetzt und getestet.
+Wie kann ein Kleinunternehmen ohne IT-Personal generative KI sinnvoll einsetzen? Das Projekt entwickelt eine Strategie in zwei Stufen (erst Automatisierung, dann ein Online-Kurs aus vorhandenem Unterrichtsmaterial) und entwirft einen KI-Agenten, den "Admissions Assistant", der Anfragen von Interessent:innen bearbeitet. Den Agenten habe ich als Prototyp in n8n mit Claude umgesetzt und getestet.
 
 ## Inhalt
 
@@ -28,12 +28,12 @@ Wie kann ein Kleinstunternehmen ohne IT-Personal generative KI sinnvoll einsetze
 
 ## Testdialog
 
-Ein fiktiver Interessent fragt nach Ausstattung und Preisen, bucht ein Kennenlerngespräch und fragt nach einem Studierendenrabatt.
+Ein fiktiver Interessent fragt nach Voraussetzungen und Preisen, äußert den Wunsch nach einem Kennenlerngespräch (der Agent schickt den Buchungslink) und fragt nach einem Studierendenrabatt.
 
-1. `screenshots/01-chat-faq-antwort.png`: Antwort ausschließlich aus der FAQ
-2. `screenshots/02-chat-buchungslink-eskalation.png`: Buchungslink (Dummy) und Eskalation, weil die FAQ zu Rabatten nichts enthält
-3. `screenshots/03-eskalations-email.png`: E-Mail an die Koordinatorin
-4. `screenshots/04-anfragen-log.png`: Log-Eintrag mit Status „escalated“
+1. `screenshots/01_chat_faq_antwort.png`: Antwort ausschließlich aus der FAQ
+2. `screenshots/02_chat_buchungslink_eskalation.png`: Buchungslink (Dummy) und Eskalation, weil die FAQ zu Rabatten nichts enthält
+3. `screenshots/03_eskalations_email.png`: E-Mail an die Koordinatorin
+4. `screenshots/04_anfragen_log.png`: Log-Eintrag mit Status "escalated"
 
 ## Was der Prototyp nicht kann
 
@@ -45,7 +45,6 @@ Ein fiktiver Interessent fragt nach Ausstattung und Preisen, bucht ein Kennenler
 
 ## Hinweise zu den Dateien
 
-- Das Abgabedokument enthält Screenshots einer früheren Version des Agenten, in der die FAQ als Datei hochgeladen war. `agent-config.json` und der Testdialog zeigen die spätere Version, in der die FAQ und das Anfragen-Log als n8n-Data-Tables angelegt sind.
 - In `agent-config.json` sind Koordinator-Adresse und Buchungslink Platzhalter. Die Tabellen- und Task-IDs stammen aus meiner n8n-Instanz und sind außerhalb davon ohne Bedeutung.
 - Die Dokumente sind meine eigenen Arbeiten. Eine Lizenz zur Weiterverwendung habe ich nicht vergeben.
 
