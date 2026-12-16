@@ -1,9 +1,7 @@
 # KI-Strategie und Agentendesign für eine Musikproduktionsschule
 
 Kursprojekt aus dem Coursera-Kurs „Generative and Agentic AI“ (Dezember 2026, mit 100 % bewertet).
-Die „School of Beat“ ist eine **fiktive** Musikproduktionsschule in Berlin. Alle Namen, Preise, E-Mail-Adressen und Links in diesem Repository sind erfunden oder Platzhalter.
-
-Dieses Repository gehört zu meinem Portfolio (Projekt 2). Dort steht die Zusammenfassung auf Deutsch, hier liegen das Originaldokument (Englisch) und der Prototyp.
+Die „School of Beat“ ist eine **fiktive** Musikproduktionsschule in Berlin. Alle Namen, Preise, E-Mail-Adressen und Links sind erfunden oder Platzhalter.
 
 ## Worum geht es?
 
