@@ -38,14 +38,8 @@ Ein fiktiver Interessent fragt nach Voraussetzungen und Preisen, äußert den Wu
 - Er wurde nur mit einer Mock-FAQ und einem Testpostfach getestet, nicht mit echten Anfragen.
 - Er sendet E-Mails ohne Freigabe. Im Konzept ist ein überwachter Start vorgesehen.
 - Einwilligung für Follow-ups und aktive KI-Kennzeichnung sind im Konzept gefordert, im Prototyp aber nicht umgesetzt. Die Regeln stehen nur in den Anweisungen, nicht als technische Sperre.
-- Die FAQ wird vollständig in den Kontext geladen. Ein Retrieval-Verfahren (RAG) kommt im Prototyp nicht zum Einsatz.
 - Der geplante Follow-up-Lauf ist angelegt, wurde aber nicht durchgespielt.
 
 ## Hinweise zu den Dateien
 
 - In `agent-config.json` sind Koordinator-Adresse und Buchungslink Platzhalter. Die Tabellen- und Task-IDs stammen aus meiner n8n-Instanz und sind außerhalb davon ohne Bedeutung.
-- Die Dokumente sind meine eigenen Arbeiten. Eine Lizenz zur Weiterverwendung habe ich nicht vergeben.
-
-## Autorin
-
-Valeria Erdmann, München · [LinkedIn](https://www.linkedin.com/in/valeria-erdmann)
